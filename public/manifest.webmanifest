@@ -1,0 +1,20 @@
+{
+  "name": "Perfect Stack",
+  "short_name": "Perfect Stack",
+  "description": "A free precision block-stacking arcade game. Tap to drop, stack perfectly, and beat your high score.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#04040e",
+  "theme_color": "#0d0d0d",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%230d0d0d'/><text y='.9em' x='6' font-size='78'>🏗️</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
